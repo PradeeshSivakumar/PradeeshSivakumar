@@ -1,117 +1,158 @@
-<h2 align="center">Hello Explorer! 👋</h2>
-
-<p align="center">
-  I’m <b>Pradeesh Sivakumar</b>, a Computer Science engineer who codes to create and learns to innovate.<br>
-  <b>Software Engineer in Training</b> · Distributed Systems · AI/ML · Full-Stack<br>
-  🎯 <b>Targeting SWE Intern 2027</b> · 📍 Chennai, Tamil Nadu, India
-</p>
-
+<!-- ============ HEADER ============ -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Pradeesh%20Sivakumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Code%20to%20create%20%C2%B7%20Learn%20to%20innovate&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Pradeesh Sivakumar banner" />
+
+  <a href="https://github.com/PradeeshSivakumar">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&height=50&lines=Software+Engineer+in+Training+%F0%9F%9A%80;Distributed+Systems+%C2%B7+AI%2FML+%C2%B7+Full-Stack;Targeting+SWE+Intern+2027+%F0%9F%8E%AF;Building+things+that+solve+real+problems+%E2%9C%A8" alt="Typing animation" />
+  </a>
+
+  <br>
+
+  <a href="https://www.linkedin.com/in/pradeesh-sivakumar-229191327/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/PradeeshSivakumar"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Internships-2ea44f?style=for-the-badge&logo=target&logoColor=white" alt="Open to internships" />
+  <img src="https://img.shields.io/badge/Based%20in-Chennai%2C%20India-ff6b6b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Chennai, India" />
+  <br><br>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=PradeeshSivakumar.PradeeshSivakumar&left_text=Explorers%20so%20far" alt="Visitor counter" />
 </div>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/pradeesh-sivakumar-229191327/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Pradeesh%20Sivakumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/PradeeshSivakumar" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-PradeeshSivakumar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-brightgreen?style=for-the-badge" alt="Open to internships" />
-</div>
+<br>
 
----
+## 👨‍💻 whoami
 
-## 🔭 About Me
-
-- 🎓 Computer Science student at **Chennai Institute of Technology**
-- 🎯 Looking for **Software Engineering internships (2027)**: on-site, hybrid or remote
-- 🏢 Built real-world solutions for **Niraltek Solutions Pvt Ltd** (visitor enquiry and employee management systems)
-- 🤖 Exploring **AI/ML** and **distributed systems**, with deep learning applied to EV charging demand prediction
-- 🌱 Currently learning: Distributed Systems, Full-Stack Development, Machine Learning
-- 💬 Ask me about: Angular, React, Firebase, Python, Android
+```js
+const pradeesh = {
+  role:      "Software Engineer in Training",
+  college:   "Chennai Institute of Technology",
+  location:  "Chennai, Tamil Nadu, India",
+  focus:     ["Distributed Systems", "AI/ML", "Full-Stack"],
+  building:  "Real-world products for real teams (Niraltek Solutions)",
+  learning:  ["System Design", "Machine Learning", "Scalable Backends"],
+  lookingFor: "SWE Internship 2027 (on-site / hybrid / remote)",
+  funFact:   "I believe technology gets powerful when shared 🌍",
+};
+```
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| [**Visitor Enquiry Management System**](https://github.com/PradeeshSivakumar/Visitor-Enquiry-Management-System-Built-for-Niraltek-Solutions-Pvt-Ltd) | Enterprise visitor and lead management platform with OCR card scanning, voice notes, filtering, search, CSV export and responsive event workflows. | Angular, HTML, OCR |
-| [**Smart-Outpass**](https://github.com/PradeeshSivakumar/Smart-Outpass) | Secure cloud-based college outpass system with role-based logins, multi-level approvals, real-time status tracking and Firebase auth and storage. | JavaScript, Firebase |
-| [**EVFlow-AI**](https://github.com/PradeeshSivakumar/EVFLow-AI) | Multi-output deep learning system that predicts EV charging demand and port availability to improve infrastructure and grid reliability. | Deep Learning, Python |
-| [**NTS Employee Management**](https://github.com/PradeeshSivakumar/NTS_Employee-management) | Employee management system built for Niraltek Solutions. | HTML, CSS |
-| [**Weather Application**](https://github.com/PradeeshSivakumar/Weather-Application) | Responsive web app showing real-time weather for any location worldwide via the OpenWeatherMap API. | JavaScript, CSS, API |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/PradeeshSivakumar/Visitor-Enquiry-Management-System-Built-for-Niraltek-Solutions-Pvt-Ltd">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PradeeshSivakumar&repo=Visitor-Enquiry-Management-System-Built-for-Niraltek-Solutions-Pvt-Ltd&theme=tokyonight&hide_border=true" alt="Visitor Enquiry Management System" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/PradeeshSivakumar/Smart-Outpass">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PradeeshSivakumar&repo=Smart-Outpass&theme=tokyonight&hide_border=true" alt="Smart-Outpass" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/PradeeshSivakumar/EVFLow-AI">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PradeeshSivakumar&repo=EVFLow-AI&theme=tokyonight&hide_border=true" alt="EVFlow-AI" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/PradeeshSivakumar/Weather-Application">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PradeeshSivakumar&repo=Weather-Application&theme=tokyonight&hide_border=true" alt="Weather Application" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+### 🔎 Project Highlights
+
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| 🏢 | **[Visitor Enquiry Management](https://github.com/PradeeshSivakumar/Visitor-Enquiry-Management-System-Built-for-Niraltek-Solutions-Pvt-Ltd)** | Enterprise lead capture with **OCR card scanning**, voice notes, smart search and filters, CSV export, event-ready responsive workflows | `Angular` `OCR` `HTML` |
+| 🎓 | **[Smart-Outpass](https://github.com/PradeeshSivakumar/Smart-Outpass)** | Cloud-based college outpass system with **role-based access**, multi-level approvals and real-time status tracking | `JavaScript` `Firebase` |
+| ⚡ | **[EVFlow-AI](https://github.com/PradeeshSivakumar/EVFLow-AI)** | **Multi-output deep learning** model forecasting EV charging demand and port availability for grid reliability | `Deep Learning` `Python` |
+| 👥 | **[NTS Employee Management](https://github.com/PradeeshSivakumar/NTS_Employee-management)** | Employee management system built for Niraltek Solutions | `HTML` `CSS` |
+| 🌦️ | **[Weather Application](https://github.com/PradeeshSivakumar/Weather-Application)** | Real-time weather for any city worldwide via the OpenWeatherMap API | `JavaScript` `CSS` `API` |
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Arsenal
+
+<div align="center">
 
 **Languages**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-plain.svg" height="45" alt="C++" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="Java" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js&perline=5" alt="Languages" />
 
 **Frontend and Mobile**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="45" alt="Angular" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="45" alt="Android Studio" />
+<img src="https://skillicons.dev/icons?i=html,css,react,angular,androidstudio&perline=5" alt="Frontend and mobile" />
 
 **Backend and Databases**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg" height="45" alt="Node.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="45" alt="Express" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="45" alt="Firebase" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="MySQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain.svg" height="45" alt="MongoDB" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,mongodb&perline=5" alt="Backend and databases" />
 
-**Tools**<br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="Docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45" alt="VS Code" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="45" alt="Canva" />
+**Tools and DevOps**<br>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&perline=4" alt="Tools" />
+
+</div>
+
+---
+
+## 🎯 Roadmap to SWE Intern 2027
+
+- [x] Build full-stack products for a real company (Niraltek Solutions)
+- [x] Ship projects across web, cloud and deep learning
+- [x] Earn foundations in Python, Data Science, AI, IoT and Cybersecurity
+- [ ] Deepen **Data Structures and Algorithms** through daily practice
+- [ ] Build a **distributed systems** project (queue, cache or load-balanced service)
+- [ ] Deploy projects with **Docker** and CI/CD
+- [ ] Contribute to open source
+- [ ] Land a **SWE internship in 2027** 🚀
 
 ---
 
 ## 📜 Certifications
 
-- **Android Developer**: EduSkills Foundation (Aug 2025)
-- **Data Visualisation Job Simulation**: Tata via Forage (Sep 2025)
-- **Google Developer Program**: Google (Mar 2025)
-- **Introduction to Programming Using Python**: Cisco Networking Academy (May 2024)
+<div align="center">
+  <img src="https://img.shields.io/badge/Android%20Developer-EduSkills-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Developer" />
+  <img src="https://img.shields.io/badge/Google%20Developer%20Program-Google-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Developer Program" />
+  <img src="https://img.shields.io/badge/Data%20Visualisation-Tata%20%C3%97%20Forage-1F6FEB?style=flat-square" alt="Tata Data Visualisation" />
+  <img src="https://img.shields.io/badge/Python-Cisco%20NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Python Cisco" />
+  <img src="https://img.shields.io/badge/Modern%20AI-Cisco%20NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Modern AI Cisco" />
+  <img src="https://img.shields.io/badge/Data%20Science-Cisco%20NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Data Science Cisco" />
+  <img src="https://img.shields.io/badge/IoT-Cisco%20NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="IoT Cisco" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Cisco%20NetAcad-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cybersecurity Cisco" />
+</div>
 
 <details>
-<summary><b>More certifications</b></summary>
+<summary><b>Also completed (LinkedIn Learning)</b></summary>
 
-- Introduction to Data Science: Cisco Networking Academy (Jan 2025)
-- Introduction to Modern AI: Cisco Networking Academy (Jan 2025)
-- Introduction to IoT: Cisco Networking Academy (Jan 2025)
-- Introduction to Cybersecurity: Cisco Networking Academy (Jan 2025)
-- Introduction to Business Analytics: LinkedIn (Feb 2025)
-- Automate and Innovate with ChatGPT, AI Agents and Zapier: LinkedIn (Jan 2025)
-- How to Boost Your Productivity with AI Tools: LinkedIn (Jan 2025)
+- Introduction to Business Analytics
+- Automate and Innovate with ChatGPT, AI Agents and Zapier
+- How to Boost Your Productivity with AI Tools
 
 </details>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=PradeeshSivakumar&layout=compact&theme=dracula" height="150" alt="Top languages" />
-  <img src="https://streak-stats.demolab.com?user=PradeeshSivakumar&theme=dracula" height="150" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=PradeeshSivakumar&layout=donut&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=PradeeshSivakumar&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PradeeshSivakumar&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution activity graph" />
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm open to internships, collaborations and interesting conversations. Reach out on [LinkedIn](https://www.linkedin.com/in/pradeesh-sivakumar-229191327/) or open an issue on any of my repos.
+## 🤝 Let's Build Something
 
 <div align="center">
-  <img src="https://pacman.abozanona.me?username=PradeeshSivakumar" alt="Contribution Pac-Man" />
+
+💡 Got an idea, an internship opening or a project to collaborate on?<br>
+Message me on **[LinkedIn](https://www.linkedin.com/in/pradeesh-sivakumar-229191327/)** or open an issue on any of my repos.
+
+<img src="https://pacman.abozanona.me?username=PradeeshSivakumar" alt="Contribution Pac-Man" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer wave" />
+
 </div>
